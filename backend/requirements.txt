@@ -1,7 +1,5 @@
-flask
-flask-cors
-gunicorn
-requests
-python-dotenv
 fastapi
 uvicorn
+python-dotenv
+requests
+google-generativeai
